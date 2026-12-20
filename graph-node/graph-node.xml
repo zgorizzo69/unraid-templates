@@ -15,7 +15,7 @@ For detailed instructions and more context, check out the Getting Started Guide.
   <Category>Other: Crypto:</Category>
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL/>
-  <Icon>https://storage.googleapis.com/graph-web/favicon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/zgorizzo69/unraid-templates/master/images/graph-node-icon.png</Icon>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
