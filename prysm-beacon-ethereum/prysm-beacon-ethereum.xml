@@ -13,7 +13,7 @@
   <Category>Other: Crypto:</Category>
   <WebUI/>
   <TemplateURL/>
-  <Icon>https://prysmaticlabs.com/assets/Prysm.svg</Icon>
+  <Icon>https://raw.githubusercontent.com/zgorizzo69/unraid-templates/master/images/prysm-beacon-ethereum-icon.svg</Icon>
   <ExtraParams/>
   <PostArgs>--datadir=/data  --rpc-host=0.0.0.0 --grpc-gateway-host=0.0.0.0 --monitoring-host=0.0.0.0 --execution-endpoint=http://geth-ethereum:8551 --jwt-secret=/data/jwt.hex --accept-terms-of-use</PostArgs>
   <CPUset/>
